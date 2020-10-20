@@ -1,2 +1,10 @@
-Voor de Volkskrant 
+# Debriefing
+
+## De opdrachtgever  
+De Volkskrant wordt gezien als een kwaliteitskrant, samen met de Trouw en het NRC handelsblad. Sinds 2009 kwam er meer aandacht voor kunste en lifestyle in de kranten artikelen en de opmaak van de krant werd gericht op het aantrekken van jongere lezers. De krant is tot 1990 een linkse krant geweest maar later is de krant meer naar rechts opgeschoven. Ze hebben een objectieve kijk op politieke zaken en leunen niet alleen naar de rechtse of linkse kant zoals veel concurrenten dat wel doen.
+
+## De opdracht  
+het Datalab van de Volkskrant heeft ons meerdere datasets voorgeschoteld die gaan over "auto's in de stad", de datasets bevatten vooral data over de parkeerplaatsen door heel Nederland. Dit is een nu nog een breed begrip en de datasets bevatten veel data waar, op het eerste oog, nog weinig uit te halen valt . Voor ons de uitdaging om uit deze verschillende datasets interessante relaties te vinden. Door de dataset door te spitten, en zelf nieuwsgierig te worden over de gemeten data, kunnen er leuke en boeiende hypotheses worden opgesteld. Het is de bedoeling om deze bevindingen te documenteren en visualiseren zodat een journalist van de Volksrant hier eventueel een artikel over zou kunnen gaan schrijven. Het visualiseren wordt een interactieve
+
+
 ![Example Volkskrant datavis](https://github.com/SimonPlanje/functional-programming/blob/main/images/volkskrant_example.PNG)d
