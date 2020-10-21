@@ -1,4 +1,4 @@
-```json  
+```js  
 
 const animals = [
     {name: 'Floppy', species: 'rabbit'},
