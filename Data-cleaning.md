@@ -4,7 +4,7 @@ Door het JSON bestand in een javascript bestand te zetten en de dataset te koppe
 
 ![Fake data](https://github.com/SimonPlanje/functional-programming/blob/main/images/fake_data_js.PNG)
 
-## Eerste stap  
+## Eerste kolom 😅💦
 
 ```javascript
 
