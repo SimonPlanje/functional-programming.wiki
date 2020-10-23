@@ -13,7 +13,7 @@ const animals = [
 ]
 
 
-//How a normal forloop would look like
+//How a normal forloop would look like to filter
 let dogs = []
 for (var i = 0; i < animals.length; i++){
     if(animals[i].species === 'dog')
