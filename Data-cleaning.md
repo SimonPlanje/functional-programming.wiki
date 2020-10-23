@@ -6,6 +6,8 @@ Door het JSON bestand in een javascript bestand te zetten en de dataset te koppe
 
 ## Eerste kolom 😅💦
 
+Ik begon met alle niet ingevulde velden te herkennen en deze een waarde te geven, zodat deze allemaal overeen komen. Ook zijn er soms streepjes ingevuld en ook deze worden getackeld, omdat ik met deze functie alles onder de 2 tekens omzet naar "GEENVOORKEUR"
+
 ```javascript
 
 const deData = data;
@@ -20,7 +22,6 @@ function fillEmptyStrings(data){
 
     data.forEach(function(value){
         if(value.politiekeVoorkeur.length < 2){
-            console.log(value.politiekeVoorkeur.length);
             cleanData.push("GEENVOORKEUR");
         }else{
             cleanData.push(value.politiekeVoorkeur);
@@ -35,24 +36,13 @@ function fillEmptyStrings(data){
 Toen dacht ik dat het slim was om hier de waardes van de kolom meteen om te zetten naar uppercase zodat er geen verschil meer kan zitten in kleine- en hoofdletters...
 
 ```js
-function fillEmptyStrings(data){
-    let cleanData = [];
-
-    data.forEach(function(value){
-        
-        if(value.politiekeVoorkeur.length < 2){
-            cleanData.push("GEENVOORKEUR");
-        }
         else{
             cleanData.push(value.politiekeVoorkeur.toUpperCase());
         }
-    })
-
-    return cleanData;
-}
 ```  
 
 Maar het leek mij uiteindelijk toch verstandiger om ook hier een kleine functie van te schrijven zodat ik deze ook kan hergebruiken voor andere kolommen en zo blijven de stappen leesbaarder en overzichelijker.
+
 ```js
 function bringAllToUpper(data){
     let dataUpperCase = [];
@@ -62,3 +52,4 @@ function bringAllToUpper(data){
     return dataUpperCase;
 }
 ```
+
