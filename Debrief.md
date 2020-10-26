@@ -18,7 +18,7 @@ De volkskrant heeft sinds 2004 al een interactieve webpagina en maken daar de da
 
 Er is een overzicht van het aantal parkeerplekken en of hier een optie is voor invaliden om te parkeren.
 
-### Welke steden zijn het meest betaalbaar om te parkeren tijdens feestdagen/koopzondagen? Welke wijken het minst af van het standaardtarief?
+### Welke steden zijn het meest betaalbaar om te parkeren tijdens feestdagen/koopzondagen? Welke wijken het minst af van het standaardtarief op deze feestelijke dagen?
 
 https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIALE-DAG/hpi4-mynq  
 In deze dataset wordt aangegeven in welke steden er alternatieve tarieven zijn voor op feestdagen en koopzondagen.
