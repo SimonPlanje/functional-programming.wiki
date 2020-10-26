@@ -4,7 +4,7 @@
 
 ### Dag 1 - 19/10/2020
 
-Kickoff met veel informatie over de opdrachtgever, ook hebben we een kort college van de Volkskrant gekregen met een toelichting van de opdracht. Verder is er veel gehamerd op dat we de komende week ook vooral moeten gaan gebruiken voor het opfrissen van weg-gezakte javascript skills.  
+Kickoff met veel informatie over de opdrachtgever, ook hebben we een kort college van de Volkskrant gekregen met een toelichting van de opdracht. Verder is er veel gehamerd op dat we de komende week ook vooral moeten gaan gebruiken voor het opfrissen van weg-gezakte javascript skills. Vandaag heb ik ook de dataset van RDW geopend en vast gekeken wat voor soort data de dataset bevat. Het was nogal overweldigend en het ingebouwde datavisualizer programma dat erin zit is nu nog super verwarrend.   
 Een dag waar veel inforamtie werd gegeven en daarna zijn we lekker Among us gaan spelen met z'n alle. 
 
 ### Dag 2 - 20/10/2020  
@@ -16,14 +16,65 @@ Vandaag weer twee college's: Live coden met Laurens voor het inladen en opschone
 
 
 ### Dag 4 - 22/10/2020
-
+Een dag waarop we de hele dag lekker zelfstandig konden werken en vragen stellen aan studiegenoten en studentassistenten over code. Ik liep vandaag zelf compleet vast met Map en Filter en kwam erachter dat ik een stap terug moest doen naar de basis. Er waren meer concepten in de code die ik nog niet goed genoeg snapte. Gelukkig kon de supportgroup me goed helpen en aan t einde van de dag heb ik heerlijk nog wat map en filter functies kunnen wegtikken. De eerste stap voor het schoonmaken van de eerste kolom is gemaakt. (Ben vandaag wel te lang in 1 probleem blijven hangen, volgende keer trek ik eerder aan de bel 😅)  
 
 ### Dag 5 - 23/10/2020
+Vandaag een hele goede slag kunnen maken met mijn cleanup-code. De kolom over "Politieke voorkeur" heb ik vandaag bijna helemaal af kunnen krijgen. Ik ben nog niet helemaal zeker of ik de functies die ik nu schrijf op de meest efficiënte manier zijn geschreven, maar ik ben al helemaal gelukkig dat de huidige code snap en goed kan toepassen. Vandaag ook een gesprek met Robert: hierin aangegeven dat ik een beetje een diesel ben wat coderen betreft. Ik heb de afgelopen week echt nodig gehad om alles op te frissen en bij te leren, en ik merk dat ik hier meer tijd voor nodig heb gehad dan de rest van mijn groepje. De RDW dataset heb ik deze week dus nog best wel achterwegen gelaten, en mij vooral gefocust op bij blijven met de javascript skills.
+
+### Weekcijfer 7,8
+Na veel schelden naar de pixels op mijn scherm, heb ik het allemaal redelijk op kunnen pakken. Vooral de laaste 2 dagen waren echt TOP!
+
+### Weekend
+
+## Week 2
+
+### Dag 6 - 26/10/2020  
+Vandaag de opdracht om meer relaties te gaan vinden in de RDW dataset. Na vandaag is het de bedoeling dat de eerste concept onderzoeksvragen op papier staan. Samen met de support group hebben gebrainstormed over de verschillende opties die er zijn met de huidige datasets. We hebben gekeken welke gemeten variabele ons interessant leek uit de dataset om relaties mee te gaan vinden. We merkte dat we door de complexiteit van de dataset een beetje op de oppervlakte blijven hangen. Er is nog weinig begrip over hoe je bijvoorbeeld verschillende datasets met elkaar kan gaan vergelijken om te kijken of daar leuke bevinden uit komen. Na de stand-up ben ik zelf nog even diep in de data gedoken en heb voor mezelf de interessantste metingen uit de dataset opgeschreven in de Wiki. Hiermee hoop ik morgen, samen met mijn groepje, een leuk onderzoek te kunnen halen. 
+
+
+### Dag 7 - 27/10/2020  
+
+
+
+### Dag 8 - 28/10/2020  
+
+
+
+### Dag 9 - 29/10/2020  
+
+
+
+### Dag 10 - 30/10/2020  
+
+
+### Weekcijfer ___
 
 
 ### Weekend
 
+## Week 3
 
-## Week 2
+### Dag 11 - 02/11/2020  
 
-### Dag 6 - 26/10/2020
+
+
+### Dag 12 - 03/11/2020  
+
+
+
+### Dag 13 - 04/11/2020  
+
+
+
+### Dag 14 - 05/11/2020  
+
+
+
+### Dag 15 - 06/11/2020  
+
+
+
+### Weekcijfer ___
+
+
+### Weekend
