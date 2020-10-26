@@ -14,23 +14,29 @@ De volkskrant heeft sinds 2004 al een interactieve webpagina en maken daar de da
 
 ## Leuke verbanden en relaties in de RDW Datasets
 
-### Invaliden parkeerplekken per stad
+* ### Invaliden parkeerplekken per stad
+  
+Er is een overzicht van het aantal parkeerplekken en of hier een optie is voor invaliden om te parkeren.  
+Ook de capiciteit wordt in deze dataset weergegeven:  
+https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s
 
-Er is een overzicht van het aantal parkeerplekken en of hier een optie is voor invaliden om te parkeren.
-
-### Welke steden zijn het meest betaalbaar om te parkeren tijdens feestdagen/koopzondagen? Welke wijken het minst af van het standaardtarief op deze feestelijke dagen?
+* ### Welke steden zijn het meest betaalbaar om te parkeren tijdens feestdagen/koopzondagen? Welke wijken het minst af van het standaardtarief op deze feestelijke dagen?
 
 https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIALE-DAG/hpi4-mynq  
 In deze dataset wordt aangegeven in welke steden er alternatieve tarieven zijn voor op feestdagen en koopzondagen.
 
-### Waar zou je het best kunnen parkeren als je niet zeker weet hoelang je er gaat staan en niet weet wanneer je er weer uit wil? (bijv midden in de nacht)
+* ### Waar zou je het best kunnen parkeren als je niet zeker weet hoelang je er gaat staan en niet weet wanneer je de parkeergarage weer gaat veralten? (bijv midden in de nacht)
 
 https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7  
 In deze dataset staat of de parkeerplekken het hele jaar open zijn en of je er altijd weer uit kan rijden, ook tijdens gesloten uren. 
 
-### Is er een relatie tussen de veel voorkomende parkeermethodes per stad en de hoeveelheid oude mensen per stad/ ontwikkeling van de stad/ parkeerdrukte. 
-#### Heeft de simpelheid van het betalen bij parkeerautomaten invloed op het parkeergedrag van de stad, parkeren er bijv meer mensen in een stad als het betalen makkelijker gaat.  
+* ### Is er een relatie tussen de veel voorkomende parkeermethodes per stad en de hoeveelheid oude mensen per stad/ ontwikkeling van de stad/ parkeerdrukte. 
+* ### Heeft de simpelheid van het betalen bij parkeerautomaten invloed op het parkeergedrag van de stad, parkeren er bijv meer mensen in een stad als het betalen makkelijker gaat.  
 Voor deze vraag moet er worden onderzocht hoe mensen het het makkelijkst vinden om te betalen bij een parkeerautomaat. En waar het dus makkelijk is om te betalen. Zit hier nog verschil in per stad?  
 https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-BETAALMETHODE-GEBIED/r3rs-ibz5  
+
+### Hoeveelheid plek is er per parkeerplaats. Welke stad zou je het best een megafeest kunnen houden en allemaal met de auto vanaf buitenaf komen?  
+Dataset over capiciteit van de parkeerplaatsen:
+https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s
 
   
