@@ -28,3 +28,9 @@ In deze dataset wordt aangegeven in welke steden er alternatieve tarieven zijn v
 https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7  
 In deze dataset staat of de parkeerplekken het hele jaar open zijn en of je er altijd weer uit kan rijden, ook tijdens gesloten uren. 
 
+### Is er een relatie tussen de veel voorkomende parkeermethodes per stad en de hoeveelheid oude mensen per stad/ ontwikkeling van de stad/ parkeerdrukte. 
+#### Heeft de simpelheid van het betalen bij parkeerautomaten invloed op het parkeergedrag van de stad, parkeren er bijv meer mensen in een stad als het betalen makkelijker gaat.  
+Voor deze vraag moet er worden onderzocht hoe mensen het het makkelijkst vinden om te betalen bij een parkeerautomaat. En waar het dus makkelijk is om te betalen. Zit hier nog verschil in per stad?  
+https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-BETAALMETHODE-GEBIED/r3rs-ibz5  
+
+  
