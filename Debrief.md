@@ -11,3 +11,20 @@ Voor ons de uitdaging om uit deze verschillende datasets interessante relaties t
 De volkskrant heeft sinds 2004 al een interactieve webpagina en maken daar de dag vandaag dit soort interactieve visualisaties:  
 ![Example Volkskrant datavis](https://github.com/SimonPlanje/functional-programming/blob/main/images/volkskrant_example.PNG)  
 [Volkskrant datavisualisaties](https://www.volkskrant.nl/nieuws-achtergrond/corona-wereldwijd-cijfers-over-het-coronavirus-in-alle-landen-op-een-rij~b14e8079/)
+
+## Leuke verbanden en relaties in de RDW Datasets
+
+### Invaliden parkeerplekken per stad
+
+Er is een overzicht van het aantal parkeerplekken en of hier een optie is voor invaliden om te parkeren.
+
+### Welke steden zijn het meest betaalbaar om te parkeren tijdens feestdagen/koopzondagen? Welke wijken het minst af van het standaardtarief?
+
+https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIALE-DAG/hpi4-mynq  
+In deze dataset wordt aangegeven in welke steden er alternatieve tarieven zijn voor op feestdagen en koopzondagen.
+
+### Waar zou je het best kunnen parkeren als je niet zeker weet hoelang je er gaat staan en niet weet wanneer je er weer uit wil? (bijv midden in de nacht)
+
+https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-PARKING-OPEN/figd-gux7  
+In deze dataset staat of de parkeerplekken het hele jaar open zijn en of je er altijd weer uit kan rijden, ook tijdens gesloten uren. 
+
