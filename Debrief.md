@@ -39,4 +39,18 @@ https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-BETAALMETHODE-GEBIED/r3rs-ib
 Dataset over capaciteit van de parkeerplaatsen:
 https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s
 
-  
+### Is er een relatie tussen de criminaliteit van een stad en het parkeergedrag van de bewoners?
+* #### Subvraag 1: zijn er meer garages in steden waar meer criminaliteit is?
+* #### Subvraag 2: In welke steden is het meest criminaliteit?
+* #### Subvraag 3: In welke steden kan er het meest op straat worden geparkeerd?
+
+## Eindkeuze onderzoeksvraag  
+
+### Waar kan je het best parkeren om vanaf de parkeerplaats te gaan wandelen/hardlopen?  
+#### Subvragen  
+* Waar lopen de wandelroutes door Nederland?
+* Welke parkeerplaatsen liggen dichtbij wandelroutes?
+* Bij welke parkeerplaatsen moet je betalen tijdens het wandelen?
+
+### visualisatie
+Het idee voor de visualisatie is een geografische kaart waar een locatie kan worden ingevuld. Op basis van deze ingevulde locatie worden de beste parkeerplaatsen ingeladen en de daarbij horende wandelroute. Ook kan er worden gefilterd op of de parkeerplaats betaald of niet mag zijn. (ook zou de bezetting van de parkeerplaats erbij kunnen om aan te geven of er vaak plek is of niet)
