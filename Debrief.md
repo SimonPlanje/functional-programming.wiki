@@ -35,8 +35,8 @@ In deze dataset staat of de parkeerplekken het hele jaar open zijn en of je er a
 Voor deze vraag moet er worden onderzocht hoe mensen het het makkelijkst vinden om te betalen bij een parkeerautomaat. En waar het dus makkelijk is om te betalen. Zit hier nog verschil in per stad?  
 https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-BETAALMETHODE-GEBIED/r3rs-ibz5  
 
-### Hoeveelheid plek is er per parkeerplaats. Welke stad zou je het best een megafeest kunnen houden en allemaal met de auto vanaf buitenaf komen?  
-Dataset over capiciteit van de parkeerplaatsen:
+### Hoeveel plek is er per parkeerplaats. Welke stad zou je het best een megafeest kunnen houden en allemaal met de auto vanaf buitenaf komen?  
+Dataset over capaciteit van de parkeerplaatsen:
 https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s
 
   
