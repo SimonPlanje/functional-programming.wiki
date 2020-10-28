@@ -33,7 +33,7 @@ Vandaag de opdracht om meer relaties te gaan vinden in de RDW dataset. Na vandaa
 
 
 ### Dag 7 - 27/10/2020  
-
+Pittige dag waarbij er vooral werd gehamerd op het concept verder uitwerken.
 
 
 ### Dag 8 - 28/10/2020  
