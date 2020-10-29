@@ -10,4 +10,4 @@
 
 
 # Research
-* Map & Filter
+* [Map & Filter](https://github.com/SimonPlanje/functional-programming/wiki/Map-&-Filter)
