@@ -9,7 +9,7 @@ het Datalab van de Volkskrant heeft ons meerdere datasets voorgeschoteld die gaa
 Voor ons de uitdaging om uit deze verschillende datasets interessante relaties te vinden. Door de datasets door te spitten, en zelf nieuwsgierig te worden over de gemeten data, kunnen er leuke en boeiende hypotheses worden opgesteld. Het is de bedoeling om deze bevindingen te documenteren en vooral visualiseren zodat een journalist van de Volksrant hier eventueel een artikel over zou kunnen gaan schrijven. Het visualiseren wordt een interactieve datavisualisatie op een zelf gebouwde website aan de hand van HTML, CSS en Javascript. De visualisatie verteld een verhaal die de gevonden bevinding uit de datasets duidelijk maakt.  
 
 De volkskrant heeft sinds 2004 al een interactieve webpagina en maken daar de dag vandaag dit soort interactieve visualisaties:  
-![Example Volkskrant datavis](https://github.com/SimonPlanje/functional-programming/blob/main/images/volkskrant_example.PNG)  
+![Example Volkskrant datavis](https://github.com/SimonPlanje/functional-programming/blob/main/week-1/images/volkskrant_example.PNG)  
 [Volkskrant datavisualisaties](https://www.volkskrant.nl/nieuws-achtergrond/corona-wereldwijd-cijfers-over-het-coronavirus-in-alle-landen-op-een-rij~b14e8079/)
 
 ## Leuke verbanden en relaties in de RDW Datasets: Ideegeneratie
