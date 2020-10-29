@@ -55,7 +55,18 @@ function bringAllToUpper(data){
     return dataUpperCase;
 }
 ```
-![data to capital letters output](https://github.com/SimonPlanje/functional-programming/blob/main/week-1/images/capitaldata.PNG)
+![data to capital letters output](https://github.com/SimonPlanje/functional-programming/blob/main/week-1/images/capitaldata.PNG)  
 
+Toen heb ik een functie geschreven om alle spaties weg te filteren uit de antwoorden van de survey. Hiervoor heb ik [deze bron](https://flaviocopes.com/how-to-replace-whitespace-javascript/#:~:text=The%20%5Cs%20meta%20character%20in,occurrence%20of%20the%20white%20space.) gebruikt.
 
-
+```js
+function removeWhiteSpace(data){
+    let dataNoSpaces = [];
+    data.map(function(value){
+        dataNoSpaces.push(value.replace(/\s/g, ''))
+//https://flaviocopes.com/how-to-replace-whitespace-javascript/#:~:text=The%20%5Cs%20meta%20character%20in,occurrence%20of%20the%20white%20space.
+    })
+    return dataNoSpaces;
+}
+```
+![data without whitespace output](https://github.com/SimonPlanje/functional-programming/blob/main/week-1/images/removeWhiteSpace.PNG)
