@@ -6,6 +6,8 @@ Door het JSON bestand in een javascript bestand te zetten en de dataset te koppe
 
 ## Eerste kolom 😅💦
 
+
+
 Ik begon met alle niet ingevulde velden te herkennen en deze een waarde te geven, zodat deze allemaal overeen komen. Ook zijn er soms streepjes ingevuld en ook deze worden getackeld, omdat ik met deze functie alles onder de 2 tekens omzet naar "GEENVOORKEUR"
 
 ```javascript
