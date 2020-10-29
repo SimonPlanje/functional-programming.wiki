@@ -12,7 +12,9 @@ De volkskrant heeft sinds 2004 al een interactieve webpagina en maken daar de da
 ![Example Volkskrant datavis](https://github.com/SimonPlanje/functional-programming/blob/main/images/volkskrant_example.PNG)  
 [Volkskrant datavisualisaties](https://www.volkskrant.nl/nieuws-achtergrond/corona-wereldwijd-cijfers-over-het-coronavirus-in-alle-landen-op-een-rij~b14e8079/)
 
-## Leuke verbanden en relaties in de RDW Datasets
+## Leuke verbanden en relaties in de RDW Datasets: Ideegeneratie
+
+>Hier is de [eindkeuze voor de onderzoeksvraag](#Volkskrant-RDW-data-eindkeuze-onderzoeksvraag)
 
 * ### Invaliden parkeerplekken per stad
   
@@ -44,13 +46,24 @@ https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/
 * #### Subvraag 2: In welke steden is het meest criminaliteit?
 * #### Subvraag 3: In welke steden kan er het meest op straat worden geparkeerd?
 
-## Eindkeuze onderzoeksvraag  
+# Volkskrant RDW data eindkeuze onderzoeksvraag
 
-### Waar kan je het best parkeren om vanaf de parkeerplaats te gaan wandelen/hardlopen?  
-#### Subvragen  
-* Waar lopen de wandelroutes door Nederland?
-* Welke parkeerplaatsen liggen dichtbij wandelroutes?
-* Bij welke parkeerplaatsen moet je betalen tijdens het wandelen?
+## Onderzoeksvraag
+> **Waar in Nederland kan het best worden geparkeerd om direct bij een wandel- of fietsroute uit te komen?**  
 
-### visualisatie
-Het idee voor de visualisatie is een geografische kaart waar een locatie kan worden ingevuld. Op basis van deze ingevulde locatie worden de beste parkeerplaatsen ingeladen en de daarbij horende wandelroute. Ook kan er worden gefilterd op of de parkeerplaats betaald of niet mag zijn. (ook zou de bezetting van de parkeerplaats erbij kunnen om aan te geven of er vaak plek is of niet)
+## Subvragen  
+* Waar lopen de wandelroutes door Nederland?  
+* Welke parkeerplaatsen liggen dichtbij wandelroutes?  
+* Bij welke parkeerplaatsen moet je betalen tijdens het wandelen?  
+* Bij welke parkeerplaatsen kunnen er invaliden mee met de wandeling?  
+* Bij welke parkeerplaatsen kan de elektrische auto worden opgeladen?  
+* Bij welke wandelroutes is de lucht het schoonst?  
+
+## Datasets
+Om deze data te kunnen visualiseren heb ik uit de RDW data de data nodig die precies laat zien waar alle parkeerplaatsen zijn door heel Nederland.  
+[Geokaart van alle parkeergarages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)  
+
+Ook heb ik een externe dataset nodig die de wandel- en fietsroutes laat zien door heel Nederland. Dit ga ik doen met de data van de [Routedatabank](https://kaarten.routedatabank.nl/index.php?@RaadplegenWandelroutes), deze data is alleen niet voor iedereen beschikbaar en moet worden aangevraagd. Dit heb ik gedaan en ik wacht nog op reactie.  
+
+## Visualisatie  
+Het idee voor de visualisatie is een geografische kaart waar de parkeerplaatsen worden weergegeven waar je het best naartoe kan gaan om te gaan hardlopen of fietsen. Er kan op meerdere variabelen worden gefilterd. Ook zou een overzicht van welke wandelroutes en parkeerplaatsen de meeste luchtvervuiling hebben. Ook kan er worden gefilterd op of de parkeerplaats betaald of niet mag zijn. Ook zou de bezetting van de parkeerplaats erbij kunnen om aan te geven of er vaak plek is of niet. Er is in ieder geval genoeg interessante parkeerdata om aan de wandeldata toe te voegen.  
