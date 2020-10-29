@@ -34,6 +34,7 @@ function fillEmptyStrings(data){
 }  
 
 ```
+![Clean data console output](https://github.com/SimonPlanje/functional-programming/blob/main/week-1/images/cleandata.PNG)
 
 Toen dacht ik dat het slim was om hier de waardes van de kolom meteen om te zetten naar uppercase zodat er geen verschil meer kan zitten in kleine- en hoofdletters...
 
@@ -54,4 +55,7 @@ function bringAllToUpper(data){
     return dataUpperCase;
 }
 ```
+![data to capital letters output](https://github.com/SimonPlanje/functional-programming/blob/main/week-1/images/capitaldata.PNG)
+
+
 
