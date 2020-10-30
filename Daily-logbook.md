@@ -33,15 +33,15 @@ Vandaag de opdracht om meer relaties te gaan vinden in de RDW dataset. Na vandaa
 
 
 ### Dag 7 - 27/10/2020  
-Pittige dag waarbij er vooral werd gehamerd op het concept verder uitwerken.
+Pittige dag waarbij er vooral werd gehamerd op het concept verder uitwerken. Het hele groepje bleef een beetje hangen op het bedenken van een goede onderzoeksvraag. Tussendoor werd vandaag ook een college over Async programmeren gegeven waardoor alles ook een beetje door elkaar ging. Ik bleef zelf erg op de oppervlakte met het vinden van een leuk inzicht in de data. Vandaag ben ik ook begonnen aan de eerste code om de RDW data te importeren. Dat lukte allemaal vrij snel, alleen liep ik dus tegen het probleem aan dat ik niet weet welke data ik ga nodig hebben voor mijn visualisatie. Ik heb dus ook verder onderzoek gedaan naar externe datasets die ik kan gebruiken naast de RDW data. En ben toen 'savonds laat tegen een hele toffe dataset aangelopen die gaat over wandelingen door heel Nederland. Hier is alleen wel toegang voor nodig, dus dat wordt mailen...
 
 
 ### Dag 8 - 28/10/2020  
 
-
+Vandaag ben ik begonnen met een mailtje sturen naar routedatabank.nl om toegang te krijgen tot de dataset over de wandelroutes door Nederland. Hier staan alle wandel en fiets routes in door heel Nederland. Het lijkt me tof om dit te gaan combineren met de parkeerplaatsen door heel Nederland. Op dit moment is mijn onderzoeksvraag: [Waar in Nederland kan het best worden geparkeerd om direct bij een wandel- of fietsroute uit te komen?](https://github.com/SimonPlanje/functional-programming/wiki/Debrief#volkskrant-rdw-data-eindkeuze-onderzoeksvraag). Ik hoop zo snel mogelijk reactie te krijgen op deze mail zodat ik aan de slag kan gaan met de data. Ook heb ik vandaag feedback gekregen op mijn onderzoeksvraag, wat nog lastig was omdat hij nu nog niet heel concreet is. Verder heb ik vandaag de eerste video gekeken van Curran Kelleher over D3, maar dit was nu nog lastig te volgen...
 
 ### Dag 9 - 29/10/2020  
-
+Vandaag begonnen met een gastcollege van Serena van de Volkskrant. Heel interessant college over haar proces als het gaat om het vinden van interessante inzichten in datasets. Dit college had ik het liefst eerder deze week gehad, omdat volgens de "planning" zijn we in principe al voorbij dat beginpunt wat Serena in haar college beschrijft. Des al niet te min was het heel informatief. Daarna hadden we de dag kickoff, en kort daarna begonnen we aan de peerreview van de repo's. Heel relaxed om feedback te krijgen op de repo. De dag was hierna wel zo goed als om. Ik had reactie gekregen van de routedatabank.nl maar ik kon er nog niet achter komen hoe ik de data met de inloggegevens kan downloaden. (Hun website is ook echt -niet te doen- traag)
 
 
 ### Dag 10 - 30/10/2020  
