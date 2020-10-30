@@ -34,7 +34,7 @@ function fillEmptyStrings(data){
 }  
 
 ```
-![Clean data console output](https://github.com/SimonPlanje/functional-programming/blob/main/week-1/images/cleandata.PNG)
+![Clean data console output](https://github.com/SimonPlanje/functional-programming/blob/main/surveyData/images/cleandata.PNG)
 
 Toen dacht ik dat het slim was om hier de waardes van de kolom meteen om te zetten naar uppercase zodat er geen verschil meer kan zitten in kleine- en hoofdletters...
 
@@ -55,7 +55,7 @@ function bringAllToUpper(data){
     return dataUpperCase;
 }
 ```
-![data to capital letters output](https://github.com/SimonPlanje/functional-programming/blob/main/week-1/images/capitaldata.PNG)  
+![data to capital letters output](https://github.com/SimonPlanje/functional-programming/blob/main/surveyData/images/capitaldata.PNG)  
 
 Toen heb ik een functie geschreven om alle spaties weg te filteren uit de antwoorden van de survey. Hiervoor heb ik [deze bron](https://flaviocopes.com/how-to-replace-whitespace-javascript/#:~:text=The%20%5Cs%20meta%20character%20in,occurrence%20of%20the%20white%20space.) gebruikt.
 
@@ -69,4 +69,4 @@ function removeWhiteSpace(data){
     return dataNoSpaces;
 }
 ```
-![data without whitespace output](https://github.com/SimonPlanje/functional-programming/blob/main/week-1/images/removeWhiteSpace.PNG)
+![data without whitespace output](https://github.com/SimonPlanje/functional-programming/blob/main/surveyData/images/removeWhiteSpace.PNG)
