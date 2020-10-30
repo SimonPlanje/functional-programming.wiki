@@ -12,3 +12,19 @@ Tot nu toe heb ik de volgende patterns toegepast op mijn eigen code:
 * Alle "vaste" values staan bovenaan, bijvoorbeeld welke kolom er aan een functie moet worden meegegeven uit een dataset
 * Under construction... ~~Alle functies die bij elkaar horen zitten in hun eigen map (methods)~~  
 
+```js 
+let whiteSpace = removeWhiteSpace(setToCaptial);
+//Alle vaste values staan bovenaan gedefinieerd zodat de lezer snapt wat er gebeurd in de code^^^
+function removeWhiteSpace(data){
+//Logische naamgeving ^^^
+    let dataNoSpaces = [];
+    data.map(function(value){
+        dataNoSpaces.push(value.replace(/\s/g, ''))
+//Elke functie heeft maar 1 functionaliteit, deze bijvoorbeeld alleen het weghalen van de spaties^^^
+    })
+    return dataNoSpaces;
+//Elke functie returned een waarde^^^
+
+}
+```
+
