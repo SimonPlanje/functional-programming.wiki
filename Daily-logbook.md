@@ -55,7 +55,7 @@ Vandaag begonnen met een gastcollege van Serena van de Volkskrant. Heel interess
 ## Week 3
 
 ### Dag 11 - 02/11/2020  
-
+Begonnen met d3, verder gegaan met de curran tutorials. Onderzoek gedaan naar hoe ik "topoGeo" data kan omzetten naar longlang data om te zetten.
 
 
 ### Dag 12 - 03/11/2020  
